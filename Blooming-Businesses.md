@@ -1,3 +1,5 @@
+![logo image](/Users/jtrumble/Library/CloudStorage/OneDrive-triOSCollege/Web Design Program/VCC/Nov 1 Assignment- wiki/Nov1_Assignment_Wiki.wiki/blooming businesses logo.png)
+
 # ℹ️ Description -
 Blooming Business is a full service business consulting firm operating in London, Ontario and surrounding areas, offering services ranging from legal support, incorporation, brand design, marketing, HR assistance, social media content creation, website/app development and on going services as required. 
 These services are offered to clients at varying points in their business. Whether you have a hobby that you want to evolve into a business, or if you need a one time service, Blooming Businesses will support clients at any and every step of their business journey.
