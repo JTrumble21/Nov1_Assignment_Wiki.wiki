@@ -1,4 +1,4 @@
-# ℹ️ Description -
+# ℹ️ Description
 Blooming Business is a full service business consulting firm operating in London, Ontario and surrounding areas, offering services ranging from legal support, incorporation, brand design, marketing, HR assistance, social media content creation, website/app development and on going services as required. 
 These services are offered to clients at varying points in their business. Whether you have a hobby that you want to evolve into a business, or if you need a one time service, Blooming Businesses will support clients at any and every step of their business journey.
 Fees are based on services rendered and while there is a base starting rate, individual invoices will be provided and prices can fluctuate with the complexity of the project.
