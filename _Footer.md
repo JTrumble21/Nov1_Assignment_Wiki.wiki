@@ -1,1 +1,1 @@
-copyright @ Blooming Businesses 2024
+© Blooming Businesses 2024
