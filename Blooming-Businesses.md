@@ -1,29 +1,38 @@
-# ℹ️** Description **
+# ℹ️ Description
 Blooming Business is a full service business consulting firm operating in London, Ontario and surrounding areas, offering services ranging from legal support, incorporation, brand design, marketing, HR assistance, social media content creation, website/app development and on going services as required. 
 These services are offered to clients at varying points in their business. Whether you have a hobby that you want to evolve into a business, or if you need a one time service, Blooming Businesses will support clients at any and every step of their business journey.
 Fees are based on services rendered and while there is a base starting rate, individual invoices will be provided and prices can fluctuate with the complexity of the project.
 
-# 📖 **Table of Contents **
+# 📖 Table of Contents
 Blooming Businesses
+ 
 Description
+ 
 Table of Contents
+ 
 Usage
+ 
 Contributing
+ 
 Credits
-License
+ 
+License 
 
-# 👩🏼‍💻 **Usage **
+# 👩🏼‍💻 Usage
 You can book services, and view/pay your invoices with Blooming Businesses through our webpage at BloomingBusiness.com, or call us at 226-236-6375. Our mobile app will be launching in 2025 for even more user convenience including new features such as a progress tracker, online chat feature, user portal for uploads and project requests and more! 
 
-# 👥👥 **Contributing** 
-Suggestions and collaborations from likeminded, business savvy individuals is always welcome! Reach me at [Email Me(mailto:jessitrumble@gmail.com)
+# 👥👥 Contributing
+Suggestions and collaborations from likeminded, business savvy individuals are always welcome! Reach me at [Email Me(mailto:jessitrumble@gmail.com)
 
-# 💯**Credits **
-Project Owner: Jessi Oostrom
+# 💯 Credits
+_Project Owner:_ Jessi Oostrom
 
-Special Thanks: triOS College for your great support through all 3 programs so far. 
+_Special Thanks:_ triOS College for your great support through all 3 programs so far. 
+
 All of my instructors, Vic Pitambar, Michel Castillo, Lori Magda, and now Michael Lewis. 
+
 Thank you CDI College for the support through the Business Management program. Ramanpreet Deo was an amazing teacher, inspiration and friend! 
+
 Without these dedicated individuals, this business venture would have never been created and given the opportunity to flourish. 
 
 # 🔏 **License**                                 
