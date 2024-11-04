@@ -1,1 +1,1 @@
-© Blooming Businesses 2024
+© Blooming Businesses. All Rights Reserved
